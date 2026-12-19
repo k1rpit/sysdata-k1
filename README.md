@@ -23,3 +23,8 @@ python3 run.py
 ---
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](#) [t.me/k1rpit718s](t.me/k1rpit718s)
+
+### License
+
+This project is licensed under the GNU General Public License v2.0 >> see the [LICENSE](LICENSE) file for details.
+
